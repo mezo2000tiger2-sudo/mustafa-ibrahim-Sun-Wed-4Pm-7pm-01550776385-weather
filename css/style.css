@@ -1,0 +1,307 @@
+body{
+    font-family: "Roboto", sans-serif;
+}
+html{
+    background-color: #262936;
+    overflow-x: hidden;
+}
+.web-nav{
+    padding: 50px 0;
+    background-color: #1e202b !important;
+}
+.navbar-brand img {
+    width: 64px;
+    height: 38px;
+    margin-right: 12px;
+}
+.navbar-brand h1{
+    margin-bottom: 5px;
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+.navbar-brand p{
+    font-size: 10px;
+    color: #BFC1C8;
+    font-weight: 300;
+    margin: 0;
+}
+.nav-link{
+    padding: 5px 25px !important;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    font-weight: 400;
+    color: white !important;
+    margin-left: 10px !important;
+}
+.nav-link:hover{
+    border-color: #009ad8 !important;
+    color: #009ad8 !important;
+}
+ .active{
+    border-color: #009ad8 !important;
+    color: #009ad8 !important;
+}
+.navbar-toggler-icon{
+    height: 18px;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+.navbar-toggler:focus {
+    text-decoration: none;
+    outline: 0;
+    box-shadow: 0 0 0 transparent;
+}
+.navbar-toggler:hover {
+    border-color: #009ad8;
+    color: #009ad8;
+}
+.navbar-toggler {
+    border: 2px solid transparent;
+    padding: 20px;
+    border-radius: 40px;
+    transition: 0.3s ease;
+    outline: none;
+} 
+.bg-image{
+        background-size: cover;
+        position: relative;
+        z-index: 0;
+    padding: 70px 0;
+    min-height: 350px;
+    background-image:url(../images/banner.png) ;
+}
+.bg-image input{
+    border-radius: 30px;
+    background-color: #1e202b !important;
+    border-color: transparent;
+    color: white;
+    padding: 20px 50px 20px 20px;
+}
+.bg-image input::placeholder{
+    color: #757575;
+    font-size: 14px;
+}
+.form-control:focus {
+    color: white;
+    background-color:#1e202b ;
+    border-color: transparent;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem transparent;
+    padding: 20px 50px 20px 20px;
+    font-size: 14px;
+    
+}
+
+.bg-image button{
+    position: absolute;
+    top: 7px;
+    right: 20px;
+    bottom: 7px;
+    padding: 0 40px;
+    border: none;
+    background: #009ad8;
+    border-radius: 30px;
+    color: white;
+}
+.bg-image button:hover{
+    background: #009ad8 !important;
+    border-radius: 30px;
+    color: white;
+}
+
+
+
+.weather-section{
+    background-color:#1e202b ;
+    position: relative;
+    z-index: 0;
+    
+}
+.weather-container > *{
+    background-color: white;
+    padding: 0 !important;
+}
+.header{
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    text-align: center;
+    font-weight: 400;
+}
+.header p{
+    color: #BFC1C8;
+    font-size: 14px;
+}
+.header p{
+    margin: 0;
+}
+.weather-content-today{
+    text-align: left;
+    padding: 30px 20px;
+    text-align: left;
+}
+.weather-content-today h2{
+    color: #BFC1C8 ;
+    font-size: 18px;
+}
+.weather-content-today span img{
+    width: 21px;
+    height: 21px;
+}
+.weather-content-today span p{
+    color: #bfc1c8;
+    font-size: 14px;
+    font-weight: 400;
+}
+.weather-content-today .temp .degree{
+    color: #ffffff ;
+    font-size: 90px;
+    margin: 0px 30px 0px 0px;
+    font-weight: 700;
+}
+.weather-content-today .temp img{
+    width: 90px;
+}
+.weather-content-today .temp .temp-in-text{
+    color: #009AD8 ;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 20px 0px ;
+}
+.bg2-light{
+    background-color: #323544;
+}
+.bg2-dark{
+    background-color: #262936;
+}
+
+.tommorow-content{
+padding: 50px 20px 10px;
+    text-align: center;
+}
+.tommorow-content img{
+    width: 48px;
+    margin-bottom: 20px;
+}
+.tommorow-content p{
+    font-size: 24px;
+    color: white;
+    font-weight: 700
+}
+.tommorow-content div{
+    color: #009AD8 ;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.weather-container{
+    position: relative;
+    z-index: 2;
+}
+.weather-section{
+    margin-top: -150px;
+    position: relative;
+    z-index: 1; 
+    background-color: transparent;
+}
+
+.weather-section::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 150px;
+    bottom: 0;
+    background-color: #1e202b;
+    z-index: 0;
+}
+.subscipe{
+    background: #262936;
+    padding: 50px 0;
+}
+.subscipe input{
+    border-radius: 30px;
+    background-color: #1e202b !important;
+    border-color: transparent;
+    color: white;
+    padding: 20px 50px 20px 20px;
+}
+.subscipe input::placeholder{
+    color: #757575;
+    font-size: 14px;
+}
+.form-control:focus {
+    color: white;
+    background-color:#1e202b ;
+    border-color: transparent;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem transparent;
+    padding: 20px 50px 20px 20px;
+    font-size: 14px;
+    
+}
+
+.subscipe button{
+    position: absolute;
+    top: 7px;
+    right: 20px;
+    bottom: 7px;
+    padding: 0 40px;
+    border: none;
+    background: #009ad8;
+    border-radius: 30px;
+    color: white;
+}
+.subscipe button:hover{
+    background: #009ad8 !important;
+    border-radius: 30px;
+    color: white;
+}
+.end-text{
+    color: #BFC1C8 ;
+    font-size: 14px;
+    margin: 20px 0px 14px ;
+    font-weight: 400;
+}
+.social-media a{
+    width: 40px;
+    height: 40px;
+    display: inline-block;
+    border-radius: 50%;
+    background: #1e202b;
+    color: #009ad8;
+    text-align: center;
+    line-height: 2;
+    transition: 0.3s ease;
+    font-size: 20px;
+}
+.social-media a:hover{
+    background: #009ad8;
+    color: white;
+}
+@media screen and (max-width:992px) {
+    .navbar-nav {
+        text-align: center;
+        background-color: #262936;
+        border-radius: 10px;
+        margin-top: 15px;
+        overflow: hidden;
+    }
+    .navbar-nav *{
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 0px;
+        margin: 0 !important;
+        padding: 20px !important;
+    }
+    .nav-link:hover{
+        border-color: transparent !important ;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+        color: #009ad8 !important;
+}
+ .active{
+    border-color:  transparent !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+}
+}

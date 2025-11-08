@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html class="h-auto" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="https://kit.fontawesome.com/bab6510a14.js" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="web-nav">
+        <nav class="navbar navbar-expand-lg m-0 p-0">
+      <div class="container">
+        <a class="navbar-brand d-flex" href="#">
+            <img src="images/logo@2x.png" alt="logo">
+            <div class="log-text">
+                <h1>Weather</h1>
+                <p>tagline goes here</p>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link" href="#">News</a>
+            <a class="nav-link" href="#">Live cameras</a>
+            <a class="nav-link" href="#">Photos</a>
+            <a class="nav-link" href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    </div>
+    <div class="bg-image">
+      <div class="container position-relative">
+        <input id="cityName" type="text" placeholder="Find your location..." class="form-control form-control-sm">
+        <button class="btn btn-primary position-absolute ">Find</button>
+      </div>
+    </div>
+    <div class="weather-section">
+      <div class="container">
+        <div class="weather-container rounded rounded-5 row p-3 overflow-hidden ">
+          <div class="today-weather bg2-light col-md-4">
+            <div class="header d-flex justify-content-between">
+              <p id="toddayDay" class="day"></p>
+              <p  id="toddayDate" class="date "></p>
+            </div>
+            <div class="weather-content-today">
+              <h2 id="Location" class="location"></h2>
+              <div class="temp">
+                <p id="todaydegree" class="degree"></p>
+                <img src="" id="toadayIcon" alt="" class="icon">
+                <p id="todayTempInText" class="temp-in-text"></p>
+              </div>
+              <div class="extra-info d-flex gap-3">
+                <span class="d-flex gap-1">
+                  <img src="images/icon-umberella.png" alt="">
+                  <p>20%</p>
+                </span>
+                <span class="d-flex gap-1"> 
+                  <img src="images/icon-wind.png" alt="">
+                  <p>18km/h</p>
+                </span >
+                <span class="d-flex gap-1">
+                  <img src="images/icon-compass.png" alt="">
+                  <p>East</p>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div id="tommorow-weather" class="tommorow-weather bg2-dark col-md-4">
+            <div class="header">
+              <p id="tommorowDay"></p>
+            </div>
+            <div class="tommorow-content">
+              <img id="tommorowIcon" src="images/116 (1).png" alt="" class="tommorow-logo">
+              <p id="tommorowDegree" class="tommorow-degree"></p>
+              <div id="tommorowTempInText" class="tommorow-temp-in-text"></div>
+            </div>
+          </div>
+          <div id="after-tommorow-weather" class="tommorow-weather bg2-light col-md-4">
+            <div class="header">
+              <p id="afterTommorowDay">Friday</p>
+            </div>
+            <div class="tommorow-content">
+              <img id="afterTommorowIcon" src="images/116 (1).png" alt="" class="tommorow-logo">
+              <p id="afterTommorowDegree" class="tommorow-degree">20.3 <sup>o</sup>C</p>
+              <div id="afterTommorowTempInText" class="tommorow-temp-in-text">cloudy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+     <div class="subscipe position-relative">
+      <div class="container ">
+        <div class="row position-relative">
+          <div class="col-md-8 mb-3 position-relative">
+            <input id="cityName" type="text" placeholder="Find your location..." class="form-control form-control-sm">
+          <button class="btn btn-primary position-absolute ">Find</button>
+          </div>
+          <div class="col-md-3 offset-md-1">
+            <div class="social-media">
+              <a href="#">
+                <i class="fa fa-facebook"></i>
+              </a>
+              <a href="#">
+                <i class="fa fa-twitter"></i>
+              </a>
+              <a href="#">
+                <i class="fa fa-google-plus"></i>
+              </a>
+              <a href="#">
+                <i class="fa fa-pinterest"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <p class="end-text">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
